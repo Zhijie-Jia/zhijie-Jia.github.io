@@ -763,9 +763,15 @@ body > .container-lg.markdown-body:not(#home1):not(#home2):not(#home4):not(#home
 }
 
 .publication-distinction {
-    color: var(--muted);
-    font-size: 0.85em;
-    font-weight: 600;
+    display: inline-block;
+    max-width: 100%;
+    margin-inline-start: 0.4em;
+    padding: 1px 6px;
+    color: #71430c;
+    background: #fff2d8;
+    border-radius: 4px;
+    font-size: 0.84em;
+    font-weight: 700;
 }
 
 .archive-links {
@@ -774,7 +780,23 @@ body > .container-lg.markdown-body:not(#home1):not(#home2):not(#home4):not(#home
 }
 
 .archive-link {
+    display: inline-block;
+    padding: 1px 6px;
+    color: var(--accent-dark);
+    background: #e6f3f1;
+    border-radius: 4px;
+    font-weight: 700;
     text-decoration: underline;
+}
+
+.site-nav a[data-section="open"]:not(.active) {
+    color: var(--accent-dark);
+    background: #e6f3f1;
+}
+
+.site-nav a[data-section="open"]:not(.active):hover {
+    color: #fff;
+    background: var(--accent);
 }
 
 #home4 > p[lang] {
@@ -1132,7 +1154,7 @@ body:not([data-section="home"]) .site-nav {
     <li><strong>贾智杰</strong>, 杨香义. <a href="https://kns.cnki.net/kcms2/article/abstract?v=PAev8JwjQitbCeq_eHzceNnw1YQU4V6PI2CqHoykSM3qSTVm9ixjOIKY7EgBRF3odiZ8Kvee3dAG9fPOe2esacDAmlIZhjxMLsuNu_YD_v9OR73Z4MBybiSNCFPOJJZNK20P1wCwBptfHomjqyy2gJV0v9R5cQk0_okgOmO3Pujepz2KgBWHKo9Q70Yq4nAwJ6REIEZAFSjVYKbiXKMeTn8UXSQ5LhvpOmOtFRqjeaFcJNLqyvI0jQT_Nrf5npfiubHgAZAC5Vz7C92fISJGH020W9c8TrFDvb_LnLW84z4=&uniplatform=NZKPT&language=CHS">迈向碳中和：中国减煤路径的模拟与评估</a>. 中国人口·资源与环境 2024;34(06).</li>
     <li><strong>Jia Z.</strong>, Wen, SY*. <a href="https://doi.org/10.1016/j.eneco.2024.107776">Interaction effects of market-based and incentive-driven low-carbon policies on carbon emissions</a>. Energy Economics 2024;137:107776.</li>
     <li><strong>Jia Z.</strong>, Liu, Y., Lin, B. <a href="https://doi.org/10.1016/j.enpol.2024.114107">The impossible triangle of carbon mitigation policy</a>. Energy Policy 2024;189:114107.</li>
-    <li><strong>Jia Z.</strong>, Wu, R., Liu, Y., Wen, S., Lin, B. <a href="https://doi.org/10.1016/j.ecolecon.2024.108163">Can carbon tariffs based on domestic embedded carbon emissions reduce more carbon leakages?</a>. Ecological Economics 2024;220:108163. <span class="publication-distinction">(2024-11 ESI HIGHLY CITED PAPER)</span> </li>
+    <li><strong>Jia Z.</strong>, Wu, R., Liu, Y., Wen, S., Lin, B. <a href="https://doi.org/10.1016/j.ecolecon.2024.108163">Can carbon tariffs based on domestic embedded carbon emissions reduce more carbon leakages?</a>. Ecological Economics 2024;220:108163. <span class="publication-distinction">2024-11 ESI HIGHLY CITED PAPER</span> </li>
     <li>Wen, S., <strong>Jia Z.</strong>*. <a href="https://doi.org/10.1016/j.jenvman.2024.121186">Call for multi-policy approach: Synergistic effects of emissions trading scheme and energy efficiency policies</a>. Journal of Environmental Management 2024;360:121186.</li>
     <li><strong>Jia Z.</strong>, Wen, S., Lin, B. <a href="https://doi.org/10.1016/j.eap.2024.01.015">Would behaviors of state-owned enterprises impact the performance of downstream industries in China?</a>. Economic Analysis and Policy 2024;81:1007–1035.</li>
   </ol>
@@ -1148,7 +1170,7 @@ body:not([data-section="home"]) .site-nav {
     <li><strong>贾智杰</strong>, 林伯强, 温师燕. <a href="https://kns.cnki.net/kcms2/article/abstract?v=3uoqIhG8C44YLTlOAiTRKu87-SJxoEJutOehf2D0XouCH-lhM6pGz7s4RFz4DhFPwW_MH-RzaCONfJNHUn-rEffcOUizOVXf&uniplatform=NZKPT">碳排放权交易试点与全要素生产率——兼论波特假说、技术溢出与污染天堂</a>. 经济学动态 2023;03:52-72. <span class="archive-links"><a class="archive-link" href="https://github.com/Zhijie-Jia/Code-for-ETSandTFP">Open access data and code</a></span></li>
     <li><strong>Jia Z.</strong>, Wen S., Wang Y. <a href="https://doi.org/10.1016/j.eneco.2023.106544">Power coming from the sky: Economic benefits of inter-regional power transmission in China</a>. Energy Economics 2023;119:106544.</li>
     <li><strong>Jia Z.</strong>* <a href="https://doi.org/10.1016/j.eneco.2022.106488">The hidden benefit: Emission trading scheme and business performance of downstream enterprises</a>. Energy Economics 2023;117:106488.</li>
-    <li><strong>Jia, Z.</strong>* <a href="https://doi.org/10.1016/j.eiar.2022.106950">What kind of enterprises and residents bear more responsibilities in carbon trading? A step-by-step analysis based on the CGE model</a>. Environmental Impact Assessment Review 2023;98:106950. <span class="publication-distinction">(2023-07 ESI HIGHLY CITED PAPER)</span></li>
+    <li><strong>Jia, Z.</strong>* <a href="https://doi.org/10.1016/j.eiar.2022.106950">What kind of enterprises and residents bear more responsibilities in carbon trading? A step-by-step analysis based on the CGE model</a>. Environmental Impact Assessment Review 2023;98:106950. <span class="publication-distinction">2023-07 ESI HIGHLY CITED PAPER</span></li>
   </ol>
 </section>
 
@@ -1159,19 +1181,19 @@ body:not([data-section="home"]) .site-nav {
     <li>Wen, S., <strong>Jia, Z.</strong>*. <a href="https://doi.org/10.1016/j.jclepro.2022.133491">Resource curse or resource blessing: Perspective on the nonlinear and regional relationships in China</a>. Journal of Cleaner Production 2022;371:133491.</li>
     <li><strong>Jia Z.</strong>, Wen S., Liu Y. <a href="https://doi.org/10.1016/j.eneco.2022.106193">China’s urban-rural inequality caused by carbon neutrality: A perspective from carbon footprint and decomposed social welfare</a>. Energy Economics 2022;113:106193.</li>
     <li><strong>贾智杰</strong>，林伯强. <a href="https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&amp;dbname=CJFDAUTO&amp;filename=ZGRZ202207016&amp;uniplatform=NZKPT&amp;v=NmkrzrSzHcCnnqA5zFjzB85GfOk2KRLql0iBwQXoSml56TSmPPyzVF43abT7gO7j">国有企业、价格管制与经济稳定——来自中国特色汽柴油市场的视角</a>. 中国人口·资源与环境 2022;32(07).</li>
-    <li><strong>Jia Z.</strong>, Lin, B. <a href="https://doi.org/10.1016/j.eneco.2022.106117">CEEEA2.0 model: A dynamic CGE model for energy-environment-economy analysis with available data and code</a>. Energy Economics 2022;112:106117. <span class="publication-distinction">(2023-05 ESI HIGHLY CITED PAPER)</span> <span class="archive-links"><a class="archive-link" href="https://github.com/Zhijie-Jia/CEEEA2.0-CGE">Open access data and code: CEEEA2.0 model</a></span></li>
+    <li><strong>Jia Z.</strong>, Lin, B. <a href="https://doi.org/10.1016/j.eneco.2022.106117">CEEEA2.0 model: A dynamic CGE model for energy-environment-economy analysis with available data and code</a>. Energy Economics 2022;112:106117. <span class="publication-distinction">2023-05 ESI HIGHLY CITED PAPER</span> <span class="archive-links"><a class="archive-link" href="https://github.com/Zhijie-Jia/CEEEA2.0-CGE">Open access data and code: CEEEA2.0 model</a></span></li>
     <li>Wen S., <strong>Jia Z</strong>*. <a href="https://doi.org/10.1016/j.resourpol.2022.102742">The energy, environment and economy impact of coal resource tax, renewable investment, and total factor productivity growth</a>. Resources Policy 2022;77:102742.</li>
     <li><strong>贾智杰</strong>, 温师燕, 朱润清. <a href="https://kns.cnki.net/kcms/detail/detail.aspx?dbcode=CJFD&amp;dbname=CJFDAUTO&amp;filename=XMDS202202003&amp;uniplatform=NZKPT&amp;v=uGeh5Lf-ff0RqxCyunRqRsgOMuw71FYC0sXc8RdTpRw-PFwmRiZU6N6aGHsgybNG">碳排放权交易与全要素碳效率——来自我国碳交易试点的证据</a>. 厦门大学学报（哲学社会科学版）2022;72,21–34.</li>
-    <li>Wen S, <strong>Jia Z</strong>*, Chen X. <a href="https://doi.org/10.1016/j.jclepro.2022.131131">Can low-carbon city pilot policies significantly improve carbon emission efficiency? Empirical evidence from China</a>. Journal of Cleaner Production 2022;346:131131 <span class="publication-distinction">(2022-11 ESI HIGHLY CITED PAPER)</span></li>
+    <li>Wen S, <strong>Jia Z</strong>*, Chen X. <a href="https://doi.org/10.1016/j.jclepro.2022.131131">Can low-carbon city pilot policies significantly improve carbon emission efficiency? Empirical evidence from China</a>. Journal of Cleaner Production 2022;346:131131 <span class="publication-distinction">2022-11 ESI HIGHLY CITED PAPER</span></li>
     <li><strong>Jia Z.</strong>, Lin B. <a href="https://doi.org/10.1016/j.energy.2022.123570">Is the rebound effect useless? A case study on the technological progress of the power industry</a>. Energy 2022;248:123570.</li>
-    <li><strong>Jia Z.</strong>*, Wen S., Sun Z. <a href="https://doi.org/10.1016/j.enpol.2022.112812">Current relationship between coal consumption and the economic development and China’s future carbon mitigation policies</a>. Energy Policy 2022;162:112812. <span class="publication-distinction">(2022-11 ESI HIGHLY CITED PAPER)</span></li>
+    <li><strong>Jia Z.</strong>*, Wen S., Sun Z. <a href="https://doi.org/10.1016/j.enpol.2022.112812">Current relationship between coal consumption and the economic development and China’s future carbon mitigation policies</a>. Energy Policy 2022;162:112812. <span class="publication-distinction">2022-11 ESI HIGHLY CITED PAPER</span></li>
   </ol>
 </section>
 
 <section class="publication-group" aria-labelledby="pub-year-2021">
   <h4 id="pub-year-2021">2021</h4>
   <ol class="publication-list" start="31">
-    <li><strong>Jia Z.</strong>, Lin B. <a href="https://doi.org/10.1016/j.energy.2021.121179">How to achieve the first step of the carbon-neutrality 2060 target in China: The coal substitution perspective</a>. Energy 2021;233:121179. <span class="publication-distinction">(2022-05 ESI HIGHLY CITED PAPER; 2022-09 ESI HOT PAPER)</span></li>
+    <li><strong>Jia Z.</strong>, Lin B. <a href="https://doi.org/10.1016/j.energy.2021.121179">How to achieve the first step of the carbon-neutrality 2060 target in China: The coal substitution perspective</a>. Energy 2021;233:121179. <span class="publication-distinction">2022-05 ESI HIGHLY CITED PAPER; 2022-09 ESI HOT PAPER</span></li>
     <li><strong>Jia Z.</strong>, Wen S, Lin B. <a href="https://doi.org/10.1016/j.apenergy.2021.117612">The effects and reacts of COVID-19 pandemic and international oil price on energy, economy, and environment in China</a>. Applied Energy 2021;302:117612.</li>
     <li>Lin B, <strong>Jia Z</strong>, Song M. <a href="https://doi.org/10.4018/JGIM.2021010102">Economic Impact of Information Industry Development and Investment Strategy for Information Industry</a>. Journal of Global Information Management 2021;29:22–43.</li>
     <li><strong>Jia Z.</strong>, Lin B. <a href="https://doi.org/10.1016/j.enpol.2020.111994">The impact of removing cross subsidies in electric power industry in China: Welfare, economy, and CO2 emission</a>. Energy Policy 2021;148:111994.</li>
@@ -1181,13 +1203,13 @@ body:not([data-section="home"]) .site-nav {
 <section class="publication-group" aria-labelledby="pub-year-2020">
   <h4 id="pub-year-2020">2020</h4>
   <ol class="publication-list" start="35">
-    <li><strong>Jia Z</strong>, Lin B. <a href="https://doi.org/10.1016/j.techfore.2020.120187">Rethinking the choice of carbon tax and carbon trading in China</a>. Technological Forecasting and Social Change 2020;159:120187. <span class="publication-distinction">(2023-01 ESI HIGHLY CITED PAPER)</span></li>
+    <li><strong>Jia Z</strong>, Lin B. <a href="https://doi.org/10.1016/j.techfore.2020.120187">Rethinking the choice of carbon tax and carbon trading in China</a>. Technological Forecasting and Social Change 2020;159:120187. <span class="publication-distinction">2023-01 ESI HIGHLY CITED PAPER</span></li>
     <li>Lin B, <strong>Jia Z</strong>*. <a href="https://doi.org/10.1057/s41599-020-00569-w">Supply control vs. demand control: why is resource tax more effective than carbon tax in reducing emissions? </a> Humanities and Social Sciences Communications 2020;7:74.</li>
     <li>Lin B, <strong>Jia Z</strong>*. <a href="https://doi.org/10.1142/S201000782041002X">Can Carbon Tax Complement Emission Trading Scheme? The Impact of Carbon Tax on Economy, Energy and Environment in China</a>. Climate Change Economics 2020;11:2041002.</li>
     <li>Lin B, <strong>Jia Z</strong>. <a href="https://doi.org/10.1016/j.enpol.2019.111164">Does the different sectoral coverage matter? An analysis of China’s carbon trading market</a>. Energy Policy 2020;137:111164.</li>
     <li>Lin B, <strong>Jia Z</strong>. <a href="https://doi.org/10.1016/j.jclepro.2020.120557">Why do we suggest small sectoral coverage in China’s carbon trading market?</a> Journal of Cleaner Production 2020;257:120557.</li>
     <li>Lin B, <strong>Jia Z</strong>. <a href="https://doi.org/10.1016/j.apenergy.2020.114605">Is emission trading scheme an opportunity for renewable energy in China? A perspective of ETS revenue redistributions</a>. Applied Energy 2020;263:114605.</li>
-    <li>Lin B, <strong>Jia Z</strong>. <a href="https://doi.org/10.1016/j.scitotenv.2019.134241">Economic, energy and environmental impact of coal-to-electricity policy in China: A dynamic recursive CGE study</a>. Science of the Total Environment 2020;698:134241. <span class="publication-distinction">(2021-09 ESI HIGHLY CITED PAPER)</span></li>
+    <li>Lin B, <strong>Jia Z</strong>. <a href="https://doi.org/10.1016/j.scitotenv.2019.134241">Economic, energy and environmental impact of coal-to-electricity policy in China: A dynamic recursive CGE study</a>. Science of the Total Environment 2020;698:134241. <span class="publication-distinction">2021-09 ESI HIGHLY CITED PAPER</span></li>
   </ol>
 </section>
 
@@ -1196,7 +1218,7 @@ body:not([data-section="home"]) .site-nav {
   <ol class="publication-list" start="42">
     <li>Lin B, <strong>Jia Z</strong>. <a href="https://doi.org/10.1016/j.scitotenv.2019.02.405">Energy, economic and environmental impact of government fines in China’s carbon trading scheme</a>. Science of the Total Environment 2019;667:658–70.</li>
     <li>杨莉莎, 朱俊鹏, <strong>贾智杰</strong>*. <a href="http://www.erj.cn/cn/mlInfo.aspx?m=20190130093538450747&amp;n=20191119110805457073&amp;tip=2">中国碳减排实现的影响因素和当前挑战——基于技术进步的视角</a>. 经济研究 2019;11:118–32.</li>
-    <li>Lin B, <strong>Jia Z</strong>. <a href="https://doi.org/10.1016/j.eneco.2018.11.030">What will China’s carbon emission trading market affect with only electricity sector involvement? A CGE based study</a>. Energy Economics 2019;78:301–11. <span class="publication-distinction">(2022-05 ESI HIGHLY CITED PAPER)</span></li>
+    <li>Lin B, <strong>Jia Z</strong>. <a href="https://doi.org/10.1016/j.eneco.2018.11.030">What will China’s carbon emission trading market affect with only electricity sector involvement? A CGE based study</a>. Energy Economics 2019;78:301–11. <span class="publication-distinction">2022-05 ESI HIGHLY CITED PAPER</span></li>
     <li>Lin B, <strong>Jia Z</strong>. <a href="https://doi.org/10.1016/j.apenergy.2019.01.194">Impacts of carbon price level in carbon emission trading market</a>. Applied Energy 2019;239:157–70.</li>
     <li>Lin B, <strong>Jia Z</strong>*. <a href="https://doi.org/10.1016/j.eneco.2019.104496">How does tax system on energy industries affect energy demand, CO2 emissions, and economy in China?</a> Energy Economics 2019;84:104496.</li>
     <li>Lin B, <strong>Jia Z</strong>. <a href="https://doi.org/10.1016/j.chieco.2019.101307">Tax rate, government revenue and economic performance: A perspective of Laffer curve</a>. China Economic Review 2019;56:101307.</li>
@@ -1226,7 +1248,7 @@ body:not([data-section="home"]) .site-nav {
 <section class="publication-group" aria-labelledby="pub-year-2016">
   <h4 id="pub-year-2016">2016</h4>
   <ol class="publication-list" start="56">
-    <li>Li W, <strong>Jia Z</strong>. <a href="https://doi.org/10.1016/j.apenergy.2016.04.086">The impact of emission trading scheme and the ratio of free quota: A dynamic recursive CGE model in China</a>. Applied Energy 2016;174:1–14. <span class="publication-distinction">(2019-09 ESI HIGHLY CITED PAPER)</span></li>
+    <li>Li W, <strong>Jia Z</strong>. <a href="https://doi.org/10.1016/j.apenergy.2016.04.086">The impact of emission trading scheme and the ratio of free quota: A dynamic recursive CGE model in China</a>. Applied Energy 2016;174:1–14. <span class="publication-distinction">2019-09 ESI HIGHLY CITED PAPER</span></li>
   </ol>
 </section>
 
