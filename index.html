@@ -15,6 +15,11 @@
             open: 'home5'
         };
 
+        function updateNavigationOffset() {
+            const height = document.querySelector('.site-navigation').getBoundingClientRect().height;
+            document.documentElement.style.setProperty('--site-navigation-height', height + 'px');
+        }
+
         function showRequestedSection() {
             const hash = location.hash.slice(1);
             let fragment = hash;
@@ -42,6 +47,7 @@
                     link.removeAttribute('aria-current');
                 }
             }
+            updateNavigationOffset();
             if (anchorSection) {
                 anchor.scrollIntoView();
             } else {
@@ -49,7 +55,10 @@
             }
         }
 
-        document.addEventListener('DOMContentLoaded', showRequestedSection);
+        document.addEventListener('DOMContentLoaded', function() {
+            showRequestedSection();
+            new ResizeObserver(updateNavigationOffset).observe(document.querySelector('.site-navigation'));
+        });
         window.addEventListener('hashchange', showRequestedSection);
     </script>
 <style>
@@ -201,18 +210,25 @@ a:hover {
     box-shadow: 0 18px 45px rgba(0, 0, 0, 0.26);
 }
 
-.site-nav {
+html {
+    scroll-padding-top: calc(var(--site-navigation-height, 80px) + 12px);
+}
+
+.site-navigation {
     position: sticky;
     top: 0;
     z-index: 10;
+    background: rgba(255, 255, 255, 0.97);
+    box-shadow: 0 8px 24px rgba(23, 32, 42, 0.08);
+    backdrop-filter: blur(10px);
+}
+
+.site-nav {
     display: flex;
     justify-content: center;
     gap: 8px;
     padding: 12px 18px;
-    background: rgba(255, 255, 255, 0.94);
     border-bottom: 1px solid var(--line);
-    box-shadow: 0 8px 24px rgba(23, 32, 42, 0.08);
-    backdrop-filter: blur(10px);
 }
 
 .site-nav a {
@@ -547,6 +563,12 @@ body > .container-lg.markdown-body:not(#home1):not(#home2):not(#home4):not(#home
     font-weight: 700;
 }
 
+.cv-author-note {
+    margin: 8px 0 0;
+    color: var(--muted);
+    font-size: 14px;
+}
+
 #home5 p {
     margin-bottom: 0;
 }
@@ -709,12 +731,17 @@ body > .container-lg.markdown-body:not(#home1):not(#home2):not(#home4):not(#home
     max-width: 1160px;
 }
 
-#home4 .cv-jumps {
-    display: flex;
+.cv-jumps {
+    display: none;
     flex-wrap: wrap;
+    justify-content: center;
     gap: 1px 18px;
-    padding-bottom: 9px;
+    padding: 3px 14px 4px;
     border-bottom: 1px solid var(--line);
+}
+
+body[data-section="archive"] .cv-jumps {
+    display: flex;
 }
 
 .cv-jumps a {
@@ -803,12 +830,6 @@ body > .container-lg.markdown-body:not(#home1):not(#home2):not(#home4):not(#home
     font-size: 15.5px;
     line-height: 1.58;
     margin-bottom: 9px;
-}
-
-#home4 h3,
-#home4 .publication-group h4,
-#contacts {
-    scroll-margin-top: 85px;
 }
 
 body:not([data-section="home"]) .site-hero {
@@ -901,8 +922,11 @@ body:not([data-section="home"]) .site-nav {
         margin-top: 0;
     }
 
-    #home4 .cv-jumps {
-        gap: 1px 12px;
+    body[data-section="archive"] .cv-jumps {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0 10px;
+        text-align: center;
     }
 }
 </style>  
@@ -934,12 +958,20 @@ body:not([data-section="home"]) .site-nav {
     </div>
 </header>
 
+<div class="site-navigation">
 <nav class="site-nav" aria-label="Main navigation">
     <a class="active" data-section="home" href="#home" aria-current="location">Home</a>
     <a data-section="about" href="#about">About</a>
     <a data-section="archive" href="#archive">CV</a>
     <a data-section="open" href="#open">Open Access</a>
 </nav>
+<nav class="cv-jumps" aria-label="CV sections">
+  <a href="#论文发表-paper-publication">论文发表 Publications</a>
+  <a href="#纵向课题-funds">纵向课题 Projects</a>
+  <a href="#获奖情况-awards">获奖 Awards</a>
+  <a href="#报刊文章-newspaper-article">报刊文章 Media</a>
+</nav>
+</div>
 
 
 <div class="container-lg px-3 my-5 markdown-body" id="home1" style="display: block;">
@@ -1119,12 +1151,6 @@ body:not([data-section="home"]) .site-nav {
 
 <div class="container-lg px-3 my-5 markdown-body" id="home4" style="display: none;">
                 <h2>CV</h2>
-<nav class="cv-jumps" aria-label="CV sections">
-  <a href="#论文发表-paper-publication">论文发表 Publications</a>
-  <a href="#纵向课题-funds">纵向课题 Projects</a>
-  <a href="#获奖情况-awards">获奖 Awards</a>
-  <a href="#报刊文章-newspaper-article">报刊文章 Media</a>
-</nav>
 <h3 id="论文发表-paper-publication">论文发表 Publications<a class="anchorjs-link " href="https://zhijie-jia.github.io/#%E8%AE%BA%E6%96%87%E5%8F%91%E8%A1%A8-paper-publication" aria-label="Anchor" data-anchorjs-icon="" style="font: 1em / 1 anchorjs-icons; padding-left: 0.375em;"></a></h3>
 
 <p lang="zh-CN">研究成果发表于《经济研究》《数量经济技术经济研究》、<em>Ecological Economics</em>、<em>Energy Economics</em> 和 <em>Applied Energy</em> 等期刊。代表作包括<a href="https://doi.org/10.1016/j.eneco.2022.106117">开放数据和代码的 CEEEA2.0 动态 CGE 模型</a>、<a href="https://doi.org/10.1016/j.ecolecon.2024.108163">碳关税与碳泄漏</a>，以及<a href="http://www.jqte.net/sljjjsjjyj/ch/reader/view_abstract.aspx?file_no=20260103&amp;flag=1">收入差距、边际消费倾向与财政政策效果</a>研究。相关研究曾被 JPubE、JDE、JEEM、<em>Research Policy</em>、<em>Nature Cities</em>、<em>Nature Reviews Electrical Engineering</em>、<em>One Earth</em>、<em>PNAS Nexus</em>、GEC 和 ES&amp;T 等期刊发表的论文引用。</p>
@@ -1252,7 +1278,7 @@ body:not([data-section="home"]) .site-nav {
   </ol>
 </section>
 
-<p class="corresponding-legend">* 为通讯作者 · * represents corresponding author</p>
+<p class="cv-author-note">* 为通讯作者 · * represents corresponding author</p>
 
 <hr>
 <h3 id="纵向课题-funds">纵向课题 Funded Projects<a class="anchorjs-link " href="https://zhijie-jia.github.io/#%E7%BA%B5%E5%90%91%E8%AF%BE%E9%A2%98-funds" aria-label="Anchor" data-anchorjs-icon="" style="font: 1em / 1 anchorjs-icons; padding-left: 0.375em;"></a></h3>
